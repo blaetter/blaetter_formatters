@@ -1,10 +1,12 @@
 # Changelog Blätter Formatters
 
-All notable changes to this module, grouped by topic. New entries go into the "Unreleased" section at the top; on deployment it gets the date.
+All notable changes to this module, grouped by topic. New entries go into the "Unreleased" section at the top; on every Live deploy it becomes a section with the date of the deploy.
 
 Sections per version: Features, Security, Bugs, Removed, Maintenance (omit empty sections).
 
 ## Unreleased
+
+## 2026-12-09 and earlier
 
 ### Features
 - New token `[node:blaetter_issue]`: the issue (content type `ausgabe`) an article belongs to in the book outline, with all node tokens of the issue behind it, e.g. `[node:blaetter_issue:field_jahr]`. The Pathauto pattern of articles can use it instead of `[node:book:parent:…]`: Token 8.x-1.18 no longer provides the book tokens once Book implements its own (Book 2.0.4 only provides `[node:book:parents:join-path]`), and Token 2.0 removes them. For all 14,337 articles of the local database both patterns give the same alias. German labels in `translations/de.po`.
