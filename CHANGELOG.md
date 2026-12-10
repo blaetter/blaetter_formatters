@@ -6,6 +6,8 @@ Sections per version: Features, Security, Bugs, Removed, Maintenance (omit empty
 
 ## Unreleased
 
+## 2026-12-10
+
 ### Features
 - Environment in the browser tab on every page, the admin theme included: `$settings['palm_title_prefix']` of `settings.php` (e.g. `'LOKAL'`, `'STAGE'`) is put in front of the page title (`src/Hook/TitlePrefixHooks.php`, `hook_preprocess_html` with `Order::Last`, so after Metatag built the title). Moved from Palm, where it only reached the frontend; the name of the setting stays. Without the setting, as on live, the title stays as it is
 
