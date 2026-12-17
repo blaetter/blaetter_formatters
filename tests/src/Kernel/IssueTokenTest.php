@@ -32,6 +32,8 @@ class IssueTokenTest extends KernelTestBase
         'field',
         'filter',
         'text',
+        // Since Drupal 11.5 the body field of book (text with summary) needs its own module.
+        'text_with_summary',
         'node',
         'book',
         'blaetter_formatters',
