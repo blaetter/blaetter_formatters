@@ -6,6 +6,8 @@ Sections per version: Features, Security, Bugs, Removed, Maintenance (omit empty
 
 ## Unreleased
 
+## 2026-12-17
+
 ### Maintenance
 - Tests run on Drupal 11.5, where the body field of books needs the new core module "text_with_summary". Nothing changes on the site.
 
